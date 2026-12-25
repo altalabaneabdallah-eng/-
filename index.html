@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1f33" />
+    <title>كهرباء هندسة | ملخصات المرحلة الثانية</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2232%22 fill=%22%230b1f33%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2242%22 fill=%22white%22>ϟ</text></svg>">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="#" aria-label="كهرباء هندسة">
+          <span class="brand-mark"><span>⚡</span></span>
+          <span>
+            <strong>كهرباء هندسة</strong>
+            <small>منصة الإسناد العلمي</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="التنقل الرئيسي">
+          <a class="active" href="#courses">المواد</a>
+          <a href="#resources">المراجع</a>
+          <a href="#method">منهجية العرض</a>
+        </nav>
+
+        <button class="profile-btn" type="button" aria-label="حساب الطالب">
+          <span class="profile-avatar">م</span>
+          <span>حسابي</span>
+          <span class="chevron">⌄</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="pulse"></span> المرحلة الثانية · الفصل الدراسي</span>
+            <h1>أتقن مواد <span>الهندسة الكهربائية</span></h1>
+            <p>ملخصات مدروسة، حلول تبسيطية، ومراجع موثّقة — كل ما تحتاجه لترتيب أسس القسم العام.</p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="#courses">استعرض المواد <span>←</span></a>
+              <a class="text-btn" href="#resources">تعرف على المراجع <span>‹</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="إحصائيات المنصة">
+            <div class="visual-ring ring-one"></div>
+            <div class="visual-ring ring-two"></div>
+            <div class="stat-card stat-main">
+              <span class="stat-icon">✓</span>
+              <div><strong>18</strong><small>موضوعاً مدروساً</small></div>
+            </div>
+            <div class="stat-card stat-side">
+              <span class="mini-icon">◫</span>
+              <div><strong>96%</strong><small>تغطية المنهج</small></div>
+            </div>
+            <div class="orbit-dot dot-one"></div>
+            <div class="orbit-dot dot-two"></div>
+            <div class="bolt">ϟ</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog" id="courses">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">مكتبة المرحلة</span>
+              <h2>المواد الدراسية</h2>
+            </div>
+            <div class="term-selector">
+              <button type="button" data-term="all" class="term active">المرحلة كاملة</button>
+              <button type="button" data-term="first" class="term">الفصل الأول</button>
+              <button type="button" data-term="second" class="term">الفصل الثاني</button>
+            </div>
+          </div>
+
+          <div class="search-row">
+            <label class="search-box">
+              <span>⌕</span>
+              <input id="courseSearch" type="search" placeholder="ابحث باسم المادة أو الموضوع..." />
+            </label>
+            <button class="filter-btn" type="button" id="filterBtn"><span>≡</span> تصفية</button>
+          </div>
+
+          <div class="course-grid" id="courseGrid">
+            <article class="course-card" data-term="first" data-search="الدوائر الكهربائية circuits resistance mesh nodal">
+              <div class="card-top">
+                <div class="course-icon navy">∿</div>
+                <span class="progress-badge">مكتمل <b>100%</b></span>
+              </div>
+              <h3>الدوائر الكهربائية</h3>
+              <p>تحليل الدوائر المستمرة والمترددة، قوانين كيرشوف، والنظم الثلاثية الطور.</p>
+              <div class="progress"><span style="width:100%"></span></div>
+              <div class="card-footer">
+                <span>12 موضوعاً</span>
+                <button type="button" class="open-course" aria-label="فتح الدوائر الكهربائية">←</button>
+              </div>
+            </article>
+
+            <article class="course-card" data-term="first" data-search="الإلكترونيات electronics diodes transistors op amp">
+              <div class="card-top">
+                <div class="course-icon blue">⌁</div>
+                <span class="progress-badge">مكتمل <b>85%</b></span>
+              </div>
+              <h3>الإلكترونيات الأساسية</h3>
+              <p>الثنائيات، الترانزستورات، مضخمات التشغيل، وتحليل الدوائر المنطقية.</p>
+              <div class="progress"><span style="width:85%"></span></div>
+              <div class="card-footer">
+                <span>10 موضوعات</span>
+                <button type="button" class="open-course" aria-label="فتح الإلكترونيات الأساسية">←</button>
+              </div>
+            </article>
+
+            <article class="course-card" data-term="first" data-search="المجالات الكهرومغناطيسية electromagnetic fields gauss maxwell">
+              <div class="card-top">
+                <div class="course-icon teal">◎</div>
+                <span class="progress-badge">مكتمل <b>72%</b></span>
+              </div>
+              <h3>المجالات الكهرومغناطيسية</h3>
+              <p>المجالات الكهربائية والمغناطيسية، ومعادلات ماكسويل والتموجات الكهرومغناطيسية.</p>
+              <div class="progress"><span style="width:72%"></span></div>
+              <div class="card-footer">
+                <span>14 موضوعاً</span>
+                <button type="button" class="open-course" aria-label="فتح المجالات الكهرومغناطيسية">←</button>
+              </div>
+            </article>
+
+            <article class="course-card" data-term="second" data-search="الآلات الكهربائية machines motors generators transformers">
+              <div class="card-top">
+                <div class="course-icon orange">⚙</div>
+                <span class="progress-badge">قيد الإعداد <b>60%</b></span>
+              </div>
+              <h3>الآلات الكهربائية</h3>
+              <p>محولات القدرة، الآلات الحثية والتزامنية، وتحليل منحنيات التشغيل والعزم.</p>
+              <div class="progress"><span style="width:60%"></span></div>
+              <div class="card-footer">
+                <span>11 موضوعاً</span>
+                <button type="button" class="open-course" aria-label="فتح الآلات الكهربائية">←</button>
+              </div>
+            </article>
+
+            <article class="course-card" data-term="second" data-search="أنظمة القدرة power systems transmission distribution">
+              <div class="card-top">
+                <div class="course-icon green">⌁</div>
+                <span class="progress-badge">مكتمل <b>78%</b></span>
+              </div>
+              <h3>أنظمة القدرة الكهربائية</h3>
+              <p>خطوط النقل، حسابات الأحمال، تدفق القدرة، والحماية الأساسية للمحطات والشبكات.</p>
+              <div class="progress"><span style="width:78%"></span></div>
+              <div class="card-footer">
+                <span>13 موضوعاً</span>
+                <button type="button" class="open-course" aria-label="فتح أنظمة القدرة">←</button>
+              </div>
+            </article>
+
+            <article class="course-card" data-term="second" data-search="القياسات والأجهزة measurements instruments sensors">
+              <div class="card-top">
+                <div class="course-icon purple">▥</div>
+                <span class="progress-badge">مكتمل <b>90%</b></span>
+              </div>
+              <h3>القياسات والأجهزة</h3>
+              <p>أجهزة القياس، الدقة واللايقين، الجسور الكهربائية، وأجهزة الاختبار الرقمية.</p>
+              <div class="progress"><span style="width:90%"></span></div>
+              <div class="card-footer">
+                <span>9 موضوعات</span>
+                <button type="button" class="open-course" aria-label="فتح القياسات والأجهزة">←</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="resources" id="resources">
+        <div class="container resources-grid">
+          <div>
+            <span class="section-kicker">المصدر قبل الملخص</span>
+            <h2>مراجع أساسية موثّقة</h2>
+          </div>
+          <div class="resource-list">
+            <a href="https://openstax.org/details/books/university-physics-volume-2" target="_blank" rel="noreferrer">
+              <span class="resource-num">01</span>
+              <span><strong>University Physics, Volume 2</strong><small>OpenStax · Electricity &amp; Magnetism</small></span>
+              <b>↗</b>
+            </a>
+            <a href="https://allaboutcircuits.com/textbook/" target="_blank" rel="noreferrer">
+              <span class="resource-num">02</span>
+              <span><strong>Electric Circuits Textbook</strong><small>All About Circuits · مرجع تحليل الدوائر</small></span>
+              <b>↗</b>
+            </a>
+            <a href="https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/" target="_blank" rel="noreferrer">
+              <span class="resource-num">03</span>
+              <span><strong>Circuits and Electronics</strong><small>MIT OpenCourseWare · محاضرات ومعادلات</small></span>
+              <b>↗</b>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="method" id="method">
+        <div class="container">
+          <div class="method-heading">
+            <span class="section-kicker">كيف نُعد الملخص؟</span>
+            <h2>منهج عرض يحفظ الترتيب العلمي</h2>
+          </div>
+          <div class="method-grid">
+            <div><span>1</span><strong>المرجع الأصلي</strong><small>تأسيس المفهوم من مصدر أكاديمي موثوق.</small></div>
+            <div><span>2</span><strong>الربط النظري</strong><small>شرح القانون مع شروط استخدامه وحدوده.</small></div>
+            <div><span>3</span><strong>التطبيق المنظم</strong><small>خطوات حل واضحة مع أمثلة وتدريبات.</small></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">تفاصيل المادة ستتوفر قريباً</div>
+    <script src="app.js"></script>
+  </body>
+</html>
